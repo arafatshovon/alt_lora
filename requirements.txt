@@ -1,0 +1,16 @@
+# PyTorch CUDA 12.8 wheels; PyPI remains the default index for other packages.
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+torch==2.8.0
+transformers==4.57.1
+peft==0.17.1
+accelerate==1.10.1
+datasets==4.2.0
+huggingface_hub==0.35.3
+numpy>=1.26,<3
+pandas>=2.2,<3
+matplotlib>=3.8,<4
+tqdm>=4.66,<5
+safetensors>=0.4.5
+sentencepiece>=0.2
+ipywidgets>=8.1,<9

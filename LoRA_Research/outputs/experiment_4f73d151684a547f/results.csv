@@ -1,0 +1,13 @@
+model,method,dataset,seed,split_seed,status,error,checkpoint
+smollm2_135m,split_altlora,dolly,42,42,invalidated_oom,Group must restart at a smaller common batch,not_evaluated
+smollm2_135m,split_altlora,dolly,2026,2026,invalidated_oom,Group must restart at a smaller common batch,not_evaluated
+smollm2_135m,split_altlora,dolly,123,123,invalidated_oom,Group must restart at a smaller common batch,not_evaluated
+smollm2_135m,base,dolly,42,42,invalidated_oom,Group must restart at a smaller common batch,not_evaluated
+smollm2_135m,base,dolly,123,123,invalidated_oom,Group must restart at a smaller common batch,not_evaluated
+smollm2_135m,lora,dolly,42,42,invalidated_oom,Group must restart at a smaller common batch,not_evaluated
+smollm2_135m,altlora,dolly,42,42,invalidated_oom,Group must restart at a smaller common batch,not_evaluated
+smollm2_135m,lora,dolly,2026,2026,invalidated_oom,Group must restart at a smaller common batch,not_evaluated
+smollm2_135m,base,dolly,2026,2026,invalidated_oom,Group must restart at a smaller common batch,not_evaluated
+smollm2_135m,altlora,dolly,2026,2026,invalidated_oom,Group must restart at a smaller common batch,not_evaluated
+smollm2_135m,lora,dolly,123,123,invalidated_oom,Group must restart at a smaller common batch,not_evaluated
+smollm2_135m,altlora,dolly,123,123,invalidated_oom,Group must restart at a smaller common batch,not_evaluated

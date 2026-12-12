@@ -1,0 +1,15 @@
+model,dataset,checkpoint,method_a,method_b,metric,paired_seeds,mean_a_minus_b,std_a_minus_b
+smollm2_135m,dolly,best,altlora,lora,test_loss,1,0.007401382057346861,nan
+smollm2_135m,dolly,best,altlora,lora,test_perplexity,1,0.06480019414449067,nan
+smollm2_135m,dolly,best,altlora,lora,normalized_exact,1,0.001330671989354621,nan
+smollm2_135m,dolly,best,altlora,lora,token_f1,1,-0.004613934975092715,nan
+smollm2_135m,dolly,best,altlora,lora,rouge_l_f1,1,-0.0029290397997511763,nan
+smollm2_135m,dolly,best,altlora,lora,training_and_validation_seconds,1,62.77499532001093,nan
+smollm2_135m,dolly,best,altlora,lora,training_peak_allocated_gib,1,0.0,nan
+smollm2_135m,dolly,last,altlora,lora,test_loss,1,0.006316359401256744,nan
+smollm2_135m,dolly,last,altlora,lora,test_perplexity,1,0.05533063543874128,nan
+smollm2_135m,dolly,last,altlora,lora,normalized_exact,1,-0.003326679973386565,nan
+smollm2_135m,dolly,last,altlora,lora,token_f1,1,-0.00966811178617244,nan
+smollm2_135m,dolly,last,altlora,lora,rouge_l_f1,1,-0.008101694901386958,nan
+smollm2_135m,dolly,last,altlora,lora,training_and_validation_seconds,1,62.77499532001093,nan
+smollm2_135m,dolly,last,altlora,lora,training_peak_allocated_gib,1,0.0,nan

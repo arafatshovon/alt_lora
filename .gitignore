@@ -2,3 +2,11 @@
 LoRA_Research/cache/**
 LoRA_Research/tmp/**
 LoRA_Research/inputs/**
+LoRA_Research/models/**
+LoRA_Research/**/README.md
+LoRA_Research/**/**.txt
+**/**.json*
+**/**.safetensors
+**/**jinja
+**/**.pt
+**/**.log
