@@ -1,0 +1,4 @@
+**venv/
+LoRA_Research/cache/**
+LoRA_Research/tmp/**
+LoRA_Research/inputs/**
